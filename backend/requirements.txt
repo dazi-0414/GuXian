@@ -1,0 +1,14 @@
+﻿# 股仙 GuXian - backend
+
+Django>=4.2,<5.1
+djangorestframework>=3.14
+django-cors-headers>=4.0
+django-filter>=23.0
+mysqlclient>=2.2
+requests>=2.31
+akshare>=1.14
+pandas>=2.0
+numpy>=1.24
+openai>=1.0
+python-decouple>=3.8
+gunicorn>=21.2
